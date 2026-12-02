@@ -1,4 +1,4 @@
-import io
+﻿import io
 import tempfile
 import zipfile
 from functools import lru_cache
@@ -70,6 +70,8 @@ def _positive_normal(rng, mean, std_dev, size):
 
 
 @app.get("/health")
+@app.get("/api/health")
+@app.get("/api/health")
 def health_check():
     return {"status": "ok", "service": "primagraphia-python"}
 
